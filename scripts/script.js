@@ -278,7 +278,7 @@ function delegatedSubmenuClick(event) {
   }
 
   // 4. Update the contents of mainEl, within an <h1>, to the contents of the <a> element clicked within subMenuEl.
-  mainEl.innerHTML = '<h1>' + event.target.textContent + '</h1';
+  mainEl.innerHTML = '<h1>' + event.target.textContent + '</h1>';
 
   // 5. If the ABOUT link is clicked, an <h1>About</h1> should be displayed.
   // well, we are handling submenu items in this event listener. the about link doesnt have submenu, so its logic wont come here. it should be in the topmenu click event above
